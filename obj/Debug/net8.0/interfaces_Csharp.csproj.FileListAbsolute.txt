@@ -1,0 +1,14 @@
+/home/diego/Documents/diego_dev/interfaces_Csharp/bin/Debug/net8.0/interfaces_Csharp
+/home/diego/Documents/diego_dev/interfaces_Csharp/bin/Debug/net8.0/interfaces_Csharp.deps.json
+/home/diego/Documents/diego_dev/interfaces_Csharp/bin/Debug/net8.0/interfaces_Csharp.runtimeconfig.json
+/home/diego/Documents/diego_dev/interfaces_Csharp/bin/Debug/net8.0/interfaces_Csharp.dll
+/home/diego/Documents/diego_dev/interfaces_Csharp/bin/Debug/net8.0/interfaces_Csharp.pdb
+/home/diego/Documents/diego_dev/interfaces_Csharp/obj/Debug/net8.0/interfaces_Csharp.GeneratedMSBuildEditorConfig.editorconfig
+/home/diego/Documents/diego_dev/interfaces_Csharp/obj/Debug/net8.0/interfaces_Csharp.AssemblyInfoInputs.cache
+/home/diego/Documents/diego_dev/interfaces_Csharp/obj/Debug/net8.0/interfaces_Csharp.AssemblyInfo.cs
+/home/diego/Documents/diego_dev/interfaces_Csharp/obj/Debug/net8.0/interfaces_Csharp.csproj.CoreCompileInputs.cache
+/home/diego/Documents/diego_dev/interfaces_Csharp/obj/Debug/net8.0/interfaces_Csharp.dll
+/home/diego/Documents/diego_dev/interfaces_Csharp/obj/Debug/net8.0/refint/interfaces_Csharp.dll
+/home/diego/Documents/diego_dev/interfaces_Csharp/obj/Debug/net8.0/interfaces_Csharp.pdb
+/home/diego/Documents/diego_dev/interfaces_Csharp/obj/Debug/net8.0/interfaces_Csharp.genruntimeconfig.cache
+/home/diego/Documents/diego_dev/interfaces_Csharp/obj/Debug/net8.0/ref/interfaces_Csharp.dll
